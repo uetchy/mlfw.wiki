@@ -3,3 +3,4 @@
 
 # 資料
 - [Jupyter Notebook](https://github.com/uetchy/mlfw/blob/master/notebooks/1%20-%20Intro%20to%20Keras.ipynb)
+- [スライド](http://nbviewer.jupyter.org/format/slides/github/uetchy/mlfw/blob/master/notebooks/1%20-%20Intro%20to%20Keras.ipynb#/)
